@@ -1,4 +1,4 @@
-<img width="460" height="118" alt="image" src="https://github.com/user-attachments/assets/a76c9bb3-a7fe-4836-89bd-95b6194287cb" /># Thom - Custom Vulnerability Scanner
+# Thom - Custom Vulnerability Scanner
 
 A Python-based automated vulnerability scanner designed to identify common security weaknesses in web applications by performing a series of intelligent security assessments. The project aims to provide security researchers, developers, students, and penetration testers with a lightweight and extensible platform for evaluating the security posture of web applications while promoting secure development practices.
 
